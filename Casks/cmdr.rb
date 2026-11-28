@@ -1,6 +1,6 @@
 cask "cmdr" do
-  version "0.61.0"
-  sha256 "03ae65626252c7459ada35979c9c23303a469637543fa2e14f33e743f8bfce70"
+  version "0.62.0"
+  sha256 "306b2977bf474dcbfe8e3a1d0f0e21effc560f744b6db73a6c510763ce157301"
 
   url "https://license.getcmdr.com/download/#{version}/universal"
   name "Cmdr"

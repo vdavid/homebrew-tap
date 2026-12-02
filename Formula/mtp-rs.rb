@@ -1,25 +1,25 @@
 class MtpRs < Formula
   desc "Universal MTP file transfer CLI built on mtp-rs"
   homepage "https://github.com/vdavid/mtp-rs"
-  version "0.11.7"
+  version "0.12.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vdavid/mtp-rs/releases/download/mtp-rs-cli-v0.11.7/mtp-rs-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "339c4ba6430d15506758a2d6649dc9caf7bef722b397e8cdaf1cba925e3c6399"
+      url "https://github.com/vdavid/mtp-rs/releases/download/mtp-rs-cli-v0.12.0/mtp-rs-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "1ca748e967fe25ab5b1494345dbf4877822451906b79f312dd0e233be3c8d9ed"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vdavid/mtp-rs/releases/download/mtp-rs-cli-v0.11.7/mtp-rs-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "833bddb1850901d2100d84cfc0bac6d9f3227a4fad164de0309cff8a66bfbf59"
+      url "https://github.com/vdavid/mtp-rs/releases/download/mtp-rs-cli-v0.12.0/mtp-rs-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "c659e76ff62bca2ce1b583ffcc41795ab6f261b5d54206a00a57492cb333cf9b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vdavid/mtp-rs/releases/download/mtp-rs-cli-v0.11.7/mtp-rs-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f05aa3ae96d7e0175abb362d19e88e1121120a25a6d057a8ea6ba69014c7d940"
+      url "https://github.com/vdavid/mtp-rs/releases/download/mtp-rs-cli-v0.12.0/mtp-rs-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "fb1963b7784dc43b9595783c1a8d63f9fdda8f0eb8fcd24735f5e81e2f6000a5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vdavid/mtp-rs/releases/download/mtp-rs-cli-v0.11.7/mtp-rs-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5c4bb0aac0c7cd1acf47f51a6a3d2fd4c6d0f0d1166e4e0a4470dea36f9027a9"
+      url "https://github.com/vdavid/mtp-rs/releases/download/mtp-rs-cli-v0.12.0/mtp-rs-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2f32d83454ad56206951ea363008818b756fd4168ca4be1fbffaca9b58fbed70"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]

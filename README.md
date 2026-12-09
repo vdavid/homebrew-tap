@@ -1,37 +1,18 @@
-# Cmdr Homebrew tap
+# David's Homebrew tap
 
-A personal Homebrew tap for [Cmdr](https://getcmdr.com), a fast, keyboard-driven dual-pane file manager for macOS.
+Command-line tools from [Cmdr](https://getcmdr.com)'s own libraries:
 
-## Help bring Cmdr to the main Homebrew cask
-
-Cmdr got rejected from the official [homebrew-cask](https://github.com/Homebrew/homebrew-cask) repo. Not because of the
-app, but because the [getcmdr/cmdr](https://github.com/getcmdr/cmdr) repo doesn't meet Homebrew's notability bar yet.
-Self-submitted casks need the source repo to have at least 90 forks, 90 watchers, or 225 stars, and Cmdr isn't there.
-You can see the rejected submission here: [homebrew-cask PR #268854](https://github.com/Homebrew/homebrew-cask/pull/268854).
-
-If you want a clean `brew install cmdr` with no tap, you can now help with three clicks. Head to
-[github.com/getcmdr/cmdr](https://github.com/getcmdr/cmdr) and:
-
-1. Star it.
-2. Watch it.
-3. Fork it.
-
-That's it. Once the repo clears the bar, Cmdr can move into the main cask and this tap goes away. Thank you so much for
-the boost.
-
-## Install
+- **[smb2](https://github.com/vdavid/smb2)**: list, stat, move, and delete files on an SMB share without mounting it.
+- **[mtp-rs](https://github.com/vdavid/mtp-rs)**: transfer files to and from phones and other MTP devices.
 
 ```sh
-brew trust --cask vdavid/tap/cmdr
-brew tap vdavid/tap
-brew install --cask cmdr
+brew install vdavid/tap/smb2
+brew install vdavid/tap/mtp-rs
 ```
 
-The `brew trust` step comes first: Homebrew asks you to okay a third-party tap once before it loads anything from it.
+## Cmdr moved to Homebrew's main catalog
 
-## Notes
+Cmdr itself now installs with a plain `brew install --cask cmdr`. If you installed it from this tap, your next
+`brew update` moves it over by itself, and the old `brew install --cask vdavid/tap/cmdr` still works.
 
-- Cmdr updates itself. The cask sets `auto_updates true`, so `brew upgrade` leaves it alone unless you pass `--greedy`.
-- The cask in this tap is bumped automatically on every Cmdr release, so it always points at the latest version.
-- Requires macOS 11 Big Sur or later.
-- Free for personal use, paid for commercial use. See [getcmdr.com](https://getcmdr.com) for the details.
+Thanks to everyone who starred, watched, and forked the repo to get it there!

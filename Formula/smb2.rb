@@ -1,25 +1,25 @@
 class Smb2 < Formula
   desc "Command-line SMB2/3 client: list, stat, move, and delete files on a share without mounting it"
   homepage "https://github.com/vdavid/smb2"
-  version "0.9.2"
+  version "0.9.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vdavid/smb2/releases/download/smb2-cli-v0.9.2/smb2-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "8bf44db612f74d164bf4ef521258a48c02d86473ed1745b9318326e7a5a4aee8"
+      url "https://github.com/vdavid/smb2/releases/download/smb2-cli-v0.9.3/smb2-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "6fe505f4a0de7edd1c6682c8aaedaf0f028520bbce650496b987226f2b934169"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vdavid/smb2/releases/download/smb2-cli-v0.9.2/smb2-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "6cb6605dada64f87f42a3f9443c53665918a26530bc5c9ca3a0839959fce68e4"
+      url "https://github.com/vdavid/smb2/releases/download/smb2-cli-v0.9.3/smb2-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "9ee22cc2f8cf661fa7f0604baacf080d0f42eb700ae6570841056092282e4721"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vdavid/smb2/releases/download/smb2-cli-v0.9.2/smb2-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "689e89dfefe771cd9fd9a9a7afbcede5819438772a586c92e751308721af8a05"
+      url "https://github.com/vdavid/smb2/releases/download/smb2-cli-v0.9.3/smb2-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "db21219c24f51305cbcfbeed3cc564067463020df528ebd0ab7e2a136a5fc6f3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vdavid/smb2/releases/download/smb2-cli-v0.9.2/smb2-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "017f606e6407472db18a21bc59870d4464961d563ae4dc922ccd1e8f8f109764"
+      url "https://github.com/vdavid/smb2/releases/download/smb2-cli-v0.9.3/smb2-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "682a68dc334095dc585abbe36268e11455470ef6c485fa3890a9fca0626cccfc"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
